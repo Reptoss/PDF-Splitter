@@ -1,0 +1,2 @@
+This program will take your PDF file and split it into many other PDF files, in your downloads folder. It saves one PDF file per page of the original file. 
+You can custom name each file by typing (one at a time, in order) each file name into your terminal. Type STOP and it will stop taking any more names and run the function. 
